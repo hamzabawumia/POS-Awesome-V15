@@ -1,0 +1,43 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"VM4t7LeiEb\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Training (Proton POS)</span>\",\"col\":12}},{\"id\":\"hBVHqyl8Lm\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Basic User Training\",\"col\":3}},{\"id\":\"mwDZJduRtX\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Training for Managers & Accountants\",\"col\":3}}]",
+ "creation": "2026-09-12 16:52:15.872573",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Training (Proton POS)",
+ "links": [],
+ "modified": "2026-09-12 16:55:17.562063",
+ "modified_by": "Administrator",
+ "module": "POSAwesome",
+ "name": "Training (Proton POS)",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 61.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Basic User Training",
+   "type": "URL",
+   "url": "https://training.icanapps.com/lms/courses/pharmacy-management-software"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Training for Managers & Accountants",
+   "type": "URL",
+   "url": "https://training.icanapps.com/lms/courses/erpnext-software-training"
+  }
+ ],
+ "title": "Training (Proton POS)"
+}
