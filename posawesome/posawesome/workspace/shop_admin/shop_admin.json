@@ -1,0 +1,53 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"r1hLbZLr5I\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Shop Admin</span>\",\"col\":12}},{\"id\":\"p_M3jlpmpH\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sales Analytics\",\"col\":3}},{\"id\":\"Sojrnqnxlu\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Daily Sales Summary\",\"col\":3}},{\"id\":\"fRTvkkoVMM\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sales by Item Group\",\"col\":3}}]",
+ "creation": "2026-11-20 11:58:59.959657",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Shop Admin",
+ "links": [],
+ "modified": "2026-11-30 21:06:02.835506",
+ "modified_by": "Administrator",
+ "module": "POSAwesome",
+ "name": "Shop Admin",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 72.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Sales Analytics",
+   "link_to": "Sales Analytics",
+   "report_ref_doctype": "Sales Order",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Daily Sales Summary",
+   "link_to": "Daily POS Sales Summary",
+   "report_ref_doctype": "POS Invoice",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Sales by Item Group",
+   "link_to": "POS Sales by Item Group",
+   "report_ref_doctype": "POS Invoice",
+   "type": "Report"
+  }
+ ],
+ "title": "Shop Admin"
+}
